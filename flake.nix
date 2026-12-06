@@ -3,7 +3,7 @@
 
   inputs = {
     # Hydenix's nixpkgs
-    hydenix-nixpkgs.url = "github:nixos/nixpkgs/12a55407652e04dcf2309436eb06fef0d3713ef3";
+    hydenix-nixpkgs.url = "github:nixos/nixpkgs/0239e8531fa85b5e6c75eb4bac462c20a9aae230";
 
     home-manager = {
       url = "github:nix-community/home-manager";
